@@ -38,38 +38,6 @@ OCL allows users- most commonly monitoring and evaluation officers at Ministries
 
 The Open Concept Lab will lower barriers to adopting standardized terminology, focusing on priority health issues in low-resource settings. 
 
-####You keep talking about sources: tell me more.
-
-Sources get to the core of what OCL is all about. Sources are packages of clinical concepts. OCL’s available sources include a curated health terminology dataset from our primary academic partner and international standards such as ICD-10, SNOMED, WHO Indicator Registry, and US Meaningful Use Clinical Quality Indicators.
-
-####What does having access to the sources allow me to do?
-
-These pre-populated dictionaries and indicator registries allow users to subscribe to and utilize existing standards sets.  Once a user has subscribed to a source, they can xxx how does the local dictionary get mapped to the sources?
-
-####Why do I need to subscribe to existing standards sets?
-Different facilities, ministries of health, donors, or other stakeholders may use customized dictionaries that serve the needs of their populations.  It is essential that the concepts in these dictionaries can be mapped to existing standards so that the data collected is interoperable, or usable by disparate groups. 
-
-Careers have been dedicated to developing the internationally-recognized standards sets. Thousands of organizations, of all sizes, rely on access to these standardized sets to determine what data to collect, when to collect it, how to collect it, and how to analyze it. 
-
-####How do I subscribe?
-add once live
-
-####I have my own set of data elements- my own source- that my ministry of health/government/donor/network has mandated we collect.  Can I upload that source? How does OCL help me manage that source?
-
-Again, this gets to the core functionality of OCL.  Users can upload their proprietary sources to OCL, and then map them to internationally recognized standards.
-
-#####To upload your source, follow these steps. 
-1. Go to your account profile by clicking your username. 
-2. xxxx need to add more about this once it’s live, including eventual screenshots/training video
-#####To map your source to international standards, follow these steps. 
-xxxxxx
-
-####Why is that important? What does mapping my proprietary sources to other sources allow me to do?
-
-This gets to the issues of interoperability and easier comparisons across disparate systems.   OCL will foster participation and engagement of a community-supported approach and in the population of an open-source, cloud-based toolset. The resultant standards-linked dictionary will facilitate stronger M&E, enabling targeted quality improvement initiatives and performance improvement that will lead to a better quality of care across healthcare and public health systems, resulting in better health outcomes, a better experience of care and reduced costs.
-
-By managing and sharing comparable data elements, communities of practice can benchmark previously incompatible data sets against each other.  Direct comparisons of data will support analyses about the comparative efficacy of interventions, and accelerate convergence on best practices.
-
 ####I’m part of an organization/network of facilities/ministry of health. I want to set up a workspace so others in my organization can co-curate our local dictionary.  
 
 Great. OCL allows organizations to search, view, export, share and compile customized subsets for their use. 
