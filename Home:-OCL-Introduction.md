@@ -70,23 +70,6 @@ This gets to the issues of interoperability and easier comparisons across dispar
 
 By managing and sharing comparable data elements, communities of practice can benchmark previously incompatible data sets against each other.  Direct comparisons of data will support analyses about the comparative efficacy of interventions, and accelerate convergence on best practices.
 
-
-####Ok, I have an account. Where do I start?
-
-Let’s start by exploring the site. 
-
-In the top right, there are resources and tools for you to use to learn about OCL and manage your account. 
-
-* “Functions” highlights the major functionalities of OCL, and explains functions that are in development. 
-* “Blog” will take you to a (weekly) blog, authored by the OCL team, detailing new implementations, features, and posing questions to the user community. 
-* Your user name is hyperlinked, and clicking it will take you to your profile page. Once on your profile page, there are a number of things you can do. 
-  * You can view your profile, including your company, and any organizations you are part of (more on that later).
-  * Using the “Edit My Profile” button, you can change your email address, company, location and language preference. If you edit any of these fields, remember to use the “Update” button to save your changes. 
-* Back on the account profile page, you can select the “E-mail” button to add other email addresses associated with your account. 
-* Select “Avatar” to upload an image or photo to associate with your account. This can be a .jpeg, .png, or .tiff. _Please keep these professional!_
-* On your profile account page, you can also see an overview of your Sources. This functionality gets to the core of OCL: the ability for users to curate a library of various code or terminology sources for reference.
- 
-
 ####I’m part of an organization/network of facilities/ministry of health. I want to set up a workspace so others in my organization can co-curate our local dictionary.  
 
 Great. OCL allows organizations to search, view, export, share and compile customized subsets for their use. 
