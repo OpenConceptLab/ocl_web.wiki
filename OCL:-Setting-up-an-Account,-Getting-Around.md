@@ -10,7 +10,7 @@ Great! First, let’s set up an account.
 4. An email will be sent to your email Inbox.
 5. Follow the link in the email to confirm your e-mail address and activate your account. 
 
-####Ok, I have an account. Where do I start?
+####I have an account. Where do I start?
 
 Let’s start by exploring the site. 
 
