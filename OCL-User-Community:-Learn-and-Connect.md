@@ -8,4 +8,3 @@ Elements of our model (online terminology search, collaborative terminology mapp
 OCL thrives on its community of users.  To facilitate communication, we’ve started two Google Groups: one aimed at the technical/developer community (ocl-dev@googlegroups.com)- see more at [OCL Developer Community], and one to the user community (ocl-users@googlegroups.com)- see more at [OCL User Community].  On these forums, users can engage in discussions, share feedback, and discover new ways to use OCL.  
 
 
-Add something about the listservs!
