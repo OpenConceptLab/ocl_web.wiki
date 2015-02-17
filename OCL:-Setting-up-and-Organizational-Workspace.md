@@ -4,7 +4,13 @@ Great. OCL allows organizations to search, view, export, share and compile custo
 
 1. To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
 
-2. Enter your OCL workspace name (abbreviated and long form), website, and location.  For example, THRIVE-Karnataka, Thrive Center for Birth & Family Wellness Karnataka, www.who.org, World Health Organization, Geneva, Switzerland. 
+2. Enter your OCL Organization's workspace name (abbreviated and long form), website, and location.  
+* For example:
+    - Organization, short form: THRIVE-Karnataka
+    - Organization, long form: Thrive Center for Birth & Family Wellness Karnataka
+    - Website: www.who.org
+    - Company: World Health Organization
+    - Location: Geneva, Switzerland 
 
 3. These can be changed at any time by going to your organization's user page.  Access the organization user page by going to your account profile, and then selecting the organization from the list bottom left. Click the gear button next to your organization's name, and make your edits.     
 
