@@ -1,9 +1,7 @@
 Welcome to the ocl_web wiki!
 
-#OCL User Documentation
+#Introduction to Open Concept Lab
 
-
-###Welcome to the Open Concept Lab!
 
 OCL is an open-source, cloud-based platform for collaborative terminology management. Use OCL to create, track versions, and share clinical concepts, indicators, and dictionaries, and export for use in other applications. Or, simply publish it as a digital, online reference. If you are using OpenMRS--the world’s most popular open-source medical record system--you can even subscribe directly to a dictionary and to keep your local concepts up-to-date.
 
@@ -77,17 +75,6 @@ This gets to the issues of interoperability and easier comparisons across dispar
 
 By managing and sharing comparable data elements, communities of practice can benchmark previously incompatible data sets against each other.  Direct comparisons of data will support analyses about the comparative efficacy of interventions, and accelerate convergence on best practices.
 
-###Signing Up/Getting Around
-
-####Ok, I want to learn more: how do I get started?
-
-Great! First, let’s set up an account. 
-
-1. Direct your browser to openconceptlab.com. 
-2. In the top right of the page, choose “Sign Up”
-3. Enter your full name, desired user name, e-mail address and password.
-4. An email will be sent to your email Inbox.
-5. Follow the link in the email to confirm your e-mail address and activate your account. 
 
 ####Ok, I have an account. Where do I start?
 
