@@ -5,6 +5,10 @@ Elements of our model (online terminology search, collaborative terminology mapp
 
 ####How can I connect with them?
 
-OCL thrives on its community of users.  To facilitate communication, we’ve started two Google Groups: one aimed at the technical/developer community (ocl-dev@googlegroups.com)- see more at [OCL Developer Community], and one to the user community (ocl-users@googlegroups.com)- see more at [OCL User Community].  On these forums, users can engage in discussions, share feedback, and discover new ways to use OCL.  
+OCL thrives on its community of users.  Join our [OCL-User Google Group](ocl-users@googlegroups.com) to connect with other users. We'll post invitations to meet ups, alert you of upcoming community forums for engagement and feedback, and initiate discussions around using and improving OCL. 
+
+####What about the open source aspect? Does OCL engage developers?
+
+Absolutely. Check out our [Developer Community](https://github.com/OpenConceptLab/ocl_web/wiki/OCL-Developer-Community) page for more information, and subscribe to our [OCL-Dev Google Group](ocl-dev@googlegroups.com) to connect with other developers working on this project. 
 
 
