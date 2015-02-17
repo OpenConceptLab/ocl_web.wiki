@@ -14,7 +14,7 @@ The Open Concept Lab is an online web application that gives users access to the
 
 ####What does OCL do?
 
-Use OCL to facilitate data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. By managing and sharing this information, communities of practice can to accelerate convergence on best practices for data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. This toolset include innovative features that provide essential benefits to users at the facility and government level.
+Users can deploy OCL to facilitate data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. By managing and sharing this information, communities of practice can to accelerate convergence on best practices for data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. This toolset include innovative features that provide essential benefits to users at the facility and government level.
 
 ####Why is that so important?
 
