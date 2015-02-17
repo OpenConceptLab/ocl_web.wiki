@@ -16,11 +16,11 @@ Let’s start by exploring the site.
 
 In the top right, there are resources and tools for you to use to learn about OCL and manage your account. 
 
-* “Functions” highlights the major functionalities of OCL, and explains functions that are in development. 
-* “Blog” will take you to a (weekly) blog, authored by the OCL team, detailing new implementations, features, and posing questions to the user community. 
-* Your user name is hyperlinked, and clicking it will take you to your profile page. Once on your profile page, there are a number of things you can do. 
+* ****Functions**** highlights the major functionalities of OCL, and explains functions that are in development. 
+* ****Blog**** will take you to a (weekly) blog, authored by the OCL team, detailing new implementations, features, and posing questions to the user community. 
+* Your ****User Name**** is hyperlinked, and clicking it will take you to your profile page. Once on your profile page, there are a number of things you can do. 
   * You can view your profile, including your company, and any organizations you are part of (more on that later).
-  * Using the “Edit My Profile” button, you can change your email address, company, location and language preference. If you edit any of these fields, remember to use the “Update” button to save your changes. 
-* Back on the account profile page, you can select the “E-mail” button to add other email addresses associated with your account. 
-* Select “Avatar” to upload an image or photo to associate with your account. This can be a .jpeg, .png, or .tiff. _Please keep these professional!_
-* On your profile account page, you can also see an overview of your Sources. This functionality gets to the core of OCL: the ability for users to curate a library of various code or terminology sources for reference.
+  * Using the ****Edit My Profile**** button, you can change your email address, company, location and language preference. If you edit any of these fields, remember to use the “Update” button to save your changes. 
+* Back on the account profile page, you can select the ****E-mail**** button to add other email addresses associated with your account. 
+* Select ****Avatar**** to upload an image or photo to associate with your account. This can be a .jpeg, .png, or .tiff. _Please keep these professional!_
+* On your profile account page, you can also see an overview of your Sources. This functionality gets to the core of OCL: the ability for users to curate a library of various code or terminology sources for reference. Explore [OCL: Sharing Sources]() and [OCL: Subscribing to Sources]() to learn more about leveraging the shared source functionality of OCL. 
