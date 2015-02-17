@@ -9,8 +9,10 @@ Again, this gets to the core functionality of OCL.  Users can upload their propr
 #####To upload your source, follow these steps. 
 1. Go to your account profile by clicking your username. 
 2. xxxx need to add more about this once it’s live, including eventual screenshots/training video
+
 #####To map your source to international standards, follow these steps. 
-xxxxxx
+1. xxxxxx
+2. xxxxxx
 
 ####Why is that important? What does mapping my proprietary sources to other sources allow me to do?
 
