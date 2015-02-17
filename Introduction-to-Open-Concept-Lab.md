@@ -1,9 +1,4 @@
-Welcome to the ocl_web wiki!
-
-#Introduction to Open Concept Lab
-
-
-OCL is an open-source, cloud-based platform for collaborative terminology management. Use OCL to create, track versions, and share clinical concepts, indicators, and dictionaries, and export for use in other applications. Or, simply publish it as a digital, online reference. If you are using OpenMRS--the world’s most popular open-source medical record system--you can even subscribe directly to a dictionary and to keep your local concepts up-to-date.
+The Open Concept Lab- OCL-  is an open-source, cloud-based platform for collaborative terminology management. Use OCL to create, track versions, and share clinical concepts, indicators, and dictionaries, and export for use in other applications. Or, simply publish it as a digital, online reference. If you are using OpenMRS--the world’s most popular open-source medical record system--you can even subscribe directly to a dictionary and to keep your local concepts up-to-date.
 
 ####So, what does that actually mean? 
 
