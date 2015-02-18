@@ -8,9 +8,9 @@ Standardized terminology is a fundamental enabler of interoperability, which is 
 
 **Example of semantic conflation** (***please tell me there is a better term for this***
 For example, blood pressure can correctly be captured in the following ways (and many others): 
-1 Two integers, one each for systolic and diastolic blood pressure; 
-2 High blood pressure during pregnancy: Yes / No / Unknown; or 
-3 A clinical diagnosis of pregnancy-associated hypertension added to the client’s problems list.
+ 1 Two integers, one each for systolic and diastolic blood pressure; 
+ 2 High blood pressure during pregnancy: Yes / No / Unknown; or 
+ 3 A clinical diagnosis of pregnancy-associated hypertension added to the client’s problems list.
 
 To achieve interoperability, it is necessary, although not sufficient, to use correct terminology; one must also use the correct set of terms to represent a domain of care. For example, a minimum dataset for pregnancy might include the client’s age, estimated date of last menstrual period, and a basic medical history including potential risk factors and previous birth statistics. The set of terms used to represent a domain of care can be packaged into a core dataset. This core dataset is usually defined by and linked to relevant **quality measures, indicators, and reports**.
 
