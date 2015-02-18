@@ -1,6 +1,6 @@
 Health informatics is the field of....(ask Jon for favorite definition). 
 
-## Standards and Interoperability 
+### Standards and Interoperability 
 
 A key enabler of quality health informatics is a commitment to using data that maps to standards and is interoperable with multiple systems, data sets, and quality measurement WHY CAN"T I THINK OF THIS WORD. 
 
