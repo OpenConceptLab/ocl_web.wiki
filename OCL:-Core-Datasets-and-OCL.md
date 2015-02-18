@@ -6,7 +6,7 @@ A core dataset represents the central data elements, quality measures and indica
 **Core dataset engineering is the process of analyzing the relationships between sets of terms, measures and indicators to infer those that are most salient to a specified use case.** The relationships are defined by mappings
 between concepts in the CIEL dictionary and one or more of the following international reference vocabularies: Systematized Nomenclature for Medicine: Clinical Terms (SNOMED CT); International Classification for Diseases version 10 (ICD-10-WHO); and Logical Observation Identifiers Names and Codes (LOINC). 
 
-**OCL leverages these mappings to support core dataset development by providing various views of the relationships between two or more concept collections.**  ****NEEDS MORE, BROKEN DOWN- IS THIS GETTING TO TECH DOCUMENTATION AND I SHOULD CHILL OUT?****
+**OCL leverages these mappings to support core dataset development by providing various views of the relationships between two or more concept collections.**  ***NEEDS MORE, BROKEN DOWN- IS THIS GETTING TO TECH DOCUMENTATION AND I SHOULD CHILL OUT?***
 
 **NEEDS A TRANSITION** The CIEL dictionary is an “interface” dictionary, which means that it puts a semantic layer in between tools and the reference dictionaries, such as SNOMED CT, LOINC, and ICD-10-WHO. The interface layer offers many advantages to using the reference dictionaries directly that make it ideally suited for the core dataset engineering process just described. A few of these advantages are:
 
