@@ -15,7 +15,7 @@ Again, this gets to the core functionality of OCL.  Users can upload their propr
 2. xxxxxx
 
 
-####Why is this important? What does mapping my proprietary sources to other sources allow me to do?
+####Why is this important? What does mapping my sources to other sources allow me to do?
 
 This gets to the issues of interoperability and easier comparisons across disparate systems.   OCL will foster participation and engagement of a community-supported approach and in the population of an open-source, cloud-based toolset. The resultant standards-linked dictionary will facilitate stronger M&E, enabling targeted quality improvement initiatives and performance improvement that will lead to a better quality of care across healthcare and public health systems, resulting in better health outcomes, a better experience of care and reduced costs.
 
