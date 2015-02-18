@@ -1,0 +1,3 @@
+Through the use of quality measures and core data sets...
+- quality measures that are ratified through crowd sourcing
+- data sets captured and curated as concepts
