@@ -1,6 +1,7 @@
 **OCL Overview**
 * [[OCL: Introduction]]
 * [[OCL: History]]
+* [[OCL: 2015 Roadmap]]
 
 **The Nuts and Bolts**
 * [[OCL: Setting up an Account, Getting Around]]
@@ -9,6 +10,8 @@
 * [[OCL: Creating and Managing Locally Used Sources]]
 
 **Major Functionalities**
+* [[OCL: Sources]]
+* [[OCL: Subsets]]
 * [[OCL: Curating and Using a Customized Dictionary]]
 * [[OCL: Health Informatics and the Role of Standards and Interoperability]]
 * [[OCL: Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
