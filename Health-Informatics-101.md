@@ -4,4 +4,4 @@ The OCL Team will keep this page fresh with resources about Health Informatics. 
 
 [Frequently asked questions concerning LOINC and other standard coding systems](https://loinc.org/faq/getting-started/loinc-and-other-standards). A resource from the [Regenstrief Institute](http://www.regenstrief.org/), a thought leader in health informatics, based at Indiana University in the United States.
  
-[LOINC and SNOMED CT: a talk by Daniel J. Vreeman, PT, DPT, MSc, Assistant Research Professor, Indiana University School of Medicine, Associate Director for Terminology Services, Regenstrief Institute, Inc.] (http://loinc.org/meetings/20131205/Handout%20-%204%20-%20LOINC%20and%20SNOMED%20CT.pdf)
+[LOINC and SNOMED CT](http://loinc.org/meetings/20131205/Handout%20-%204%20-%20LOINC%20and%20SNOMED%20CT.pdf). Presentation materials from a talk by Daniel J. Vreeman, PT, DPT, MSc, Assistant Research Professor, Indiana University School of Medicine, Associate Director for Terminology Services, Regenstrief Institute, Inc. 
