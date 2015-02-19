@@ -22,3 +22,6 @@
 **Get Involved**
 * [[OCL User Community: Learn and Connect]]
 * [[OCL Developer Community: Learn and Contribute]]
+
+**Supplemental Resources**
+* [[OCL: Supporting a Principled Approach to Digital Development]]
