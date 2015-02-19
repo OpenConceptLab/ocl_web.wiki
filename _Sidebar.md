@@ -1,17 +1,21 @@
-OCL Overview
+**OCL Overview**
 * [[OCL: Introduction]]
 * [[OCL: History]]
 
-The Nuts and Bolts
+**The Nuts and Bolts**
 * [[OCL: Setting up an Account, Getting Around]]
 * [[OCL: Setting up an Organizational Workspace]]
-
-Major Functionalities
 * [[OCL: Subscribing to Sources]]
 * [[OCL: Creating and Managing Locally Used Sources]]
-* [[OCL: Curating and Using a Customized Dictionary]]
 
-Get Involved
+**Major Functionalities**
+* [[OCL: Curating and Using a Customized Dictionary]]
+* [[OCL: Health Informatics and the Role of Standards and Interoperability]]
+* [[OCL: Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
+
+**Educational Resources**
+* [[Health Informatics 101]] 
+
+**Get Involved**
 * [[OCL User Community: Learn and Connect]]
 * [[OCL Developer Community: Learn and Contribute]]
-
