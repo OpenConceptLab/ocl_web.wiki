@@ -11,7 +11,7 @@
 
 **Major Functionalities**
 * [[OCL: Sources]]
-* [[OCL: Subsets]]
+* [[OCL: Subsets/Dictionaries/Collections]]
 * [[OCL: Curating and Using a Customized Dictionary]]
 * [[OCL: Health Informatics and the Role of Standards and Interoperability]]
 * [[OCL: Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
