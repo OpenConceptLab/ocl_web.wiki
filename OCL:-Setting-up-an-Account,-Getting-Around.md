@@ -12,7 +12,7 @@ Great! First, let’s set up an account.
 
 ####Getting Around
 
-Let’s start by exploring the site. 
+**Let’s start by exploring the site.** 
 
 In the top right, there are resources and tools for you to use to learn about OCL and manage your account. 
 
