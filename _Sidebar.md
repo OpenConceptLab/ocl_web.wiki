@@ -4,17 +4,17 @@
 * [[OCL: 2015 Roadmap]]
 
 **The Nuts and Bolts**
-* [[Setting up an Account, Getting Around]]
-* [[Setting up an Organizational Workspace]]
-* [[Subscribing to Sources]]
-* [[Creating and Managing Locally Used Sources]]
+* [[OCL: Setting up an Account, Getting Around]]
+* [[OCL: Setting up an Organizational Workspace]]
+* [[OCL: Subscribing to Sources]]
+* [[OCL: Creating and Managing Locally Used Sources]]
 
 **Major Functionalities**
-* [[Sources]]
-* [[Dictionaries]]
-* [[Curating and Using a Customized Dictionary]]
-* [[Health Informatics and the Role of Standards and Interoperability]]
-* [[Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
+* [[OCL: Sources]]
+* [[OCL: Dictionaries]]
+* [[OCL: Curating and Using a Customized Dictionary]]
+* [[OCL: Health Informatics and the Role of Standards and Interoperability]]
+* [[OCL: Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
 
 **Educational Resources**
 * [[Health Informatics 101]] 
