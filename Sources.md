@@ -9,6 +9,6 @@ Careers have been dedicated to developing the internationally-recognized standar
 
 
 **Learn how to** 
-* subscribe to a source [[OCL: Subscribing to Sources]]
-* share sources [[OCL: Sharing Sources]] and 
-* manage sources [[OCL: Creating and Managing Locally Used Sources]]
+* subscribe to a source [[Subscribing to Sources]]
+* share sources [[Sharing Sources]] and 
+* manage sources [[Creating and Managing Locally Used Sources]]
