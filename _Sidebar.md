@@ -10,11 +10,11 @@
 * [[OCL: Creating and Managing Locally Used Sources]]
 
 **Major Functionalities**
-* [[OCL: Sources]]
-* [[OCL: Dictionaries]]
-* [[OCL: Curating and Using a Customized Dictionary]]
-* [[OCL: Health Informatics and the Role of Standards and Interoperability]]
-* [[OCL: Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
+* [[Sources]]
+* [[Dictionaries]]
+* [[Curating and Using a Customized Dictionary]]
+* [[Health Informatics and the Role of Standards and Interoperability]]
+* [[Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
 
 **Educational Resources**
 * [[Health Informatics 101]] 
