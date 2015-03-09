@@ -4,10 +4,10 @@
 * [[OCL: 2015 Roadmap]]
 
 **The Nuts and Bolts**
-* [[OCL: Setting up an Account, Getting Around]]
-* [[OCL: Setting up an Organizational Workspace]]
-* [[OCL: Subscribing to Sources]]
-* [[OCL: Creating and Managing Locally Used Sources]]
+* [[Setting up an Account, Getting Around]]
+* [[Setting up an Organizational Workspace]]
+* [[Subscribing to Sources]]
+* [[Creating and Managing Locally Used Sources]]
 
 **Major Functionalities**
 * [[Sources]]
