@@ -9,7 +9,7 @@
 
 ###Q2 2015
 
-In mid-2015, OCL will allow users to subscribe to multiple [[sources]] (Apelon use case)
+In mid-2015, OCL will allow users to subscribe to multiple [[OCL: Sources]] (Apelon use case)
 
 ###Q3 2015
   * Ability to curate collections, share subsets and core data sets is live.	
