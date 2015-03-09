@@ -1,7 +1,7 @@
 **OCL Overview**
-* [[OCL: Introduction]]
-* [[OCL: History]]
-* [[OCL: 2015 Roadmap]]
+* [[Introduction]]
+* [[History]]
+* [[2015 Roadmap]]
 
 **The Nuts and Bolts**
 * [[Setting up an Account, Getting Around]]
