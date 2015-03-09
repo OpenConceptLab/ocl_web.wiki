@@ -8,7 +8,8 @@
     * OCL is currently (Q1 2015) launching its subscription module, allowing the Kenya Ministry of Health to subscribe to the complete [CIEL dictionary](http://ciel.dbmi.columbia.edu/ciel/?q=conceptdictionary). 
 
 ###Q2 2015
-  * Users can subscribe to multiple sources (Apelon use case)
+
+In mid-2015, OCL will allow users to subscribe to multiple [[sources]] (Apelon use case)
 
 ###Q3 2015
   * Ability to curate collections, share subsets and core data sets is live.	
