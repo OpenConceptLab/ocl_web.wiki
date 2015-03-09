@@ -14,6 +14,6 @@ Great. OCL allows organizations to search, view, export, share and compile custo
 
 3. These can be changed at any time by going to your organization's user page.  Access the organization user page by going to your account profile, and then selecting the organization from the list bottom left. Click the gear button next to your organization's name, and make your edits.     
 
-####I bet there are others at my project/facility/school/organization who would like to explore OCL and participate in selecting sources, importing proprietary sources and choosing collections to subscribe to in our workspace. How can I invite them to join me?
+####There are others at my project/facility/school/organization who would like to explore OCL and participate in selecting sources, importing proprietary sources and choosing collections to subscribe to in our workspace. How can I invite them to join me?
 
 add info once ticket is resolved
