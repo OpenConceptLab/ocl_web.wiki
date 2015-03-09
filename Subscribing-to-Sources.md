@@ -5,4 +5,4 @@ Sources get to the core of what OCL is all about. Sources are packages of clinic
 ####How do I subscribe?
 add once live
 
-Learn about the importance of sources at [[Sources and Their Power]]
+Learn about the importance of sources at [[Sources]]
