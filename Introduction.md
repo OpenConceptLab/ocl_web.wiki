@@ -1,26 +1,9 @@
-The Open Concept Lab- OCL-  is an open-source, cloud-based platform for collaborative terminology management. Use OCL to create, track versions, and share clinical concepts, indicators, and dictionaries, and export for use in other applications. Or, simply publish it as a digital, online reference. If you are using OpenMRS--the world’s most popular open-source medical record system--you can even subscribe directly to a dictionary and to keep your local concepts up-to-date.
-
-####So, what does that actually mean? 
-
+####The Basics
 The Open Concept Lab is an online web application that gives users access to the most commonly used sources of health informatics codes. For a primer on health informatics, see this video/slidedeck. 
 
-####What does OCL do?
+####What is OCL?
 
-Users can deploy OCL to facilitate data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. By managing and sharing this information, communities of practice can to accelerate convergence on best practices for data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. This toolset include innovative features that provide essential benefits to users at the facility and government level.
-
-####Why is that so important?
-
-Standardized terminology is the fundamental enabler of interoperability- it gives meaning to data regardless of where, when, how, or by whom it was collected. The adoption and utilization of standardized terminology allows disparate health data reporting systems to benchmark their data in a more meaningful way, which will accelerate dissemination and implementation of best practices, resulting in better health outcomes, a better experience of care and reduced costs. 
-
-For more about standardized terminology and interoperability, view this video. 
-
-####What’s standing in the way of using standardized terminology?
-
-Barriers to leveraging standardized terminology to achieve meaningful information exchange remain prohibitively high, especially in low-resource settings where capacity is limited and vertical information silos are common. This means that despite unprecedented amounts of data being available, we still cannot meaningfully track what services are being provided, at what level of quality, and what are the patient outcomes. Moreover, the ability to compare outcomes and the efficacy of interventions in different settings is limited, stymieing the adoption of best practices. 
-
-####Where does OCL come into play?
-
-The aim of the Open Concept Lab solution is to increase liquidity of data across organizational and technical boundaries by dramatically improving the usability and relevance of curated terminology resources.
+The Open Concept Lab- OCL-  is an open-source, cloud-based platform for collaborative terminology management. Use OCL to create, track versions, and share clinical concepts, indicators, and dictionaries, and export for use in other applications. Or, simply publish it as a digital, online reference. If you are using OpenMRS--the world’s most popular open-source medical record system--you can even subscribe directly to a dictionary and to keep your local concepts up-to-date.
 
 ####What does OCL allow me to do?
 
