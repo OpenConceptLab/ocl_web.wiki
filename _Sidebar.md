@@ -11,7 +11,7 @@
 
 **Major Functionalities**
 * [[Sources]]
-* [[Dictionaries]]
+* [[Dictionaries and Collections]]
 * [[Curating and Using a Customized Dictionary]]
 * [[Health Informatics and the Role of Standards and Interoperability]]
 * [[Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
