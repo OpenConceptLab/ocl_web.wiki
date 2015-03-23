@@ -1,10 +1,6 @@
-The Open Concept Lab- OCL-  is an open-source, cloud-based platform for collaborative terminology management. It gives users access to the most commonly used sources of health informatics codes.
+The Open Concept Lab- OCL-   for collaborative terminology management. It gives users access to the most commonly used sources of health informatics codes.
 
-Further, it supports the creation of  further, you can create, track versions, and share clinical concepts, indicators, and dictionaries, and export for use in other applications. Or, simply publish it as a digital, online reference. If you are using OpenMRS--the world’s most popular open-source medical record system--you can even subscribe directly to a dictionary and to keep your local concepts up-to-date.
-
-####So, what does that actually mean? 
-
-The Open Concept Lab is an online web application that gives users access to the most commonly used sources of health informatics codes. It allows you to map your concepts/codes to internationally standardized terminology, which makes data interoperable  For a primer on health informatics, see this video/slidedeck. 
+The Open Concept Lab- OCL- is is an open-source, cloud-based platform and online web application that gives users access to the most commonly used sources of health informatics codes. It allows you to map your concepts/codes to internationally standardized terminology, which makes data interoperable with more reporting systems. For a primer on health informatics, see this video/slidedeck. 
 
 ####What does OCL do?
 
