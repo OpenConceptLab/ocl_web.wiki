@@ -11,4 +11,3 @@
 * Share a collection
 
 Create an OCL Account
-[http://imgur.com/6BL6J23](Create an OCL Account)
