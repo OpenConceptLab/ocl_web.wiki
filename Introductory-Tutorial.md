@@ -1,18 +1,14 @@
-###Learning Objectives for the CommCare Beginner Tutorial
+###Learning Objectives for the Open Concept Lab Beginner Tutorial
 
-#####In this tutorial you will learn the following:
-* Creating a new CommCare project space
-* Use of the CommCare Form Builder
-* Building and testing CommCare applications
+#####In this tutorial you will learn how to:
+* Create an OCL account
+* Create an OCL organizational workspace
+* Subscribe to sources
+* Create a concept
+* Map a concept to existing standards
+* Access collections
+* Create a collection
+* Share a collection
 
-#####The specific skills you will learn are:
-* Setting up a new project space
-* Changing form, module, and application names
-* Creating a new form
-* Adding, deleting, and changing the order of questions in a form
-* Adding Question IDs and Display Text to a question
-* Adding a display condition using the Expression Builder
-* Adding a validation condition using the Expression Builder
-* Testing forms in CloudCare
-* Making a new version of an application
-* Testing a form in CommCare
+Create an OCL Account
+![](http://imgur.com/6BL6J23)
