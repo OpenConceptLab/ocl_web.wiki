@@ -2,6 +2,7 @@
 * [[Introduction]]
 * [[History]]
 * [[2015 Roadmap]]
+* [[CIEL]]- brief, explain the partnership
 
 **The Nuts and Bolts**
 * [[Getting Started]]
@@ -13,18 +14,18 @@
 **Reference**
 * [[Setting up an Account]]
 * [[Creating a new Organization]]
-* [[Creating a new Sources]]
-* [[Creating a new Collections]]
+* [[Creating a new Source]]
+* [[Creating a new Collection]]
 * [[Curating and Using a Customized Dictionary]]
 
 **Get Involved**
 * [[OCL User Community: Learn and Connect]]
 * [[OCL Developer Community: Learn and Contribute]]
 
-**Educational Resources**
+**Educational Resources** REMOVE
 * [[Health Informatics 101]] 
 * [[Health Informatics and the Role of Standards and Interoperability]]
 
-**Supplemental Resources and Planned Functionality**
+**Supplemental Resources and Planned Functionality** REMOVE
 * [[OCL: Supporting a Principled Approach to Digital Development]]
 * [[Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
