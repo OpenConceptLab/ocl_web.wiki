@@ -6,14 +6,16 @@ Sources get to the core of what OCL is all about. Sources are packages of clinic
 
 Again, this gets to the core functionality of OCL.  Users can upload their proprietary sources to OCL, and then map them to internationally recognized standards. Mapping your terminology to standardized terminology increases the interoperability of data. 
 
-#####To *upload* your source, follow these steps. 
+#####To *create concepts*
 1. Go to your account profile by clicking your username. 
 2. xxxx need to add more about this once it’s live, including eventual screenshots/training video
 
-#####To *map* your source to international standards, follow these steps. 
+#####To *map* your concepts to other concepts in OCL, follow these steps. 
 1. xxxxxx
 2. xxxxxx
 
+Internal mapping
+External mapping
 
 ####Why is this important? What does mapping my sources to other sources allow me to do?
 
