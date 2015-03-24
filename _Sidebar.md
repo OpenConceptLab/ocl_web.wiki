@@ -14,15 +14,15 @@
 * [[Subsetting Sources]]
 * [[Collections]]
 * [[Curating and Using a Customized Dictionary]]
-* [[Health Informatics and the Role of Standards and Interoperability]]
-* [[Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
-
-**Educational Resources**
-* [[Health Informatics 101]] 
 
 **Get Involved**
 * [[OCL User Community: Learn and Connect]]
 * [[OCL Developer Community: Learn and Contribute]]
 
-**Supplemental Resources**
+**Educational Resources**
+* [[Health Informatics 101]] 
+* [[Health Informatics and the Role of Standards and Interoperability]]
+
+**Supplemental Resources and Planned Functionality**
 * [[OCL: Supporting a Principled Approach to Digital Development]]
+* [[Core Datasets and OCL Improving Collaboration in Developing High Quality M&E Systems]]
