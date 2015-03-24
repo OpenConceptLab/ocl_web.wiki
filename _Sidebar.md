@@ -7,8 +7,8 @@
 * [[Getting Started]]
 * [[Creating and Managing Sources]]
 * [[Setting up an Organizational Workspace]]
-* [[Subscribing to Sources with OpenMRS]]
 * [[Mapping Concepts]]
+* [[Subscribing to Sources with OpenMRS]]
 
 **Major Functionalities**
 * [[Setting up an Account]]
