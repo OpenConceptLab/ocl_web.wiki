@@ -1,4 +1,5 @@
 ####What are sources?
+Sources are packages of clinical concepts. OCL’s available sources include a curated health terminology dataset from our primary academic partner (the CIEL dictionary) and international standards such as ICD-10, SNOMED, WHO Indicator Registry, and US Meaningful Use Clinical Quality Indicators.
 
 ####What does having access to the sources allow me to do?
 
