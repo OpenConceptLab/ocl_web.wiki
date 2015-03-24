@@ -10,7 +10,7 @@
 * [[Mapping Concepts]]
 * [[Subscribing to Sources with OpenMRS]]
 
-**Major Functionalities**
+**Reference**
 * [[Setting up an Account]]
 * [[Creating a new Organization]]
 * [[Creating a new Sources]]
