@@ -8,6 +8,7 @@
 * [[Creating and Managing Locally Used Sources]]
 * [[Setting up an Organizational Workspace]]
 * [[Subscribing to Sources]]
+* [[Mapping Concepts]]
 
 **Major Functionalities**
 * [[Setting up an Account]]
