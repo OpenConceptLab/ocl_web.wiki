@@ -7,14 +7,14 @@
 * [[Getting Started]]
 * [[Creating and Managing Locally Used Sources]]
 * [[Setting up an Organizational Workspace]]
-* [[Subscribing to Sources]]
+* [[Subscribing to Sources with OpenMRS]]
 * [[Mapping Concepts]]
 
 **Major Functionalities**
 * [[Setting up an Account]]
-* [[Sources]]
-* [[Subsetting Sources]]
-* [[Collections]]
+* [[Creating a new Organization]]
+* [[Creating a new Sources]]
+* [[Creating a new Collections]]
 * [[Curating and Using a Customized Dictionary]]
 
 **Get Involved**
