@@ -4,12 +4,13 @@
 * [[2015 Roadmap]]
 
 **The Nuts and Bolts**
-* [[Setting up an Account, Getting Around]]
+* [[Getting Started]]
+* [[Creating and Managing Locally Used Sources]]
 * [[Setting up an Organizational Workspace]]
 * [[Subscribing to Sources]]
-* [[Creating and Managing Locally Used Sources]]
 
 **Major Functionalities**
+* [[Setting up an Account]]
 * [[Sources]]
 * [[Subsetting Sources]]
 * [[Collections]]
