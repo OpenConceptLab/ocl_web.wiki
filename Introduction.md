@@ -26,6 +26,9 @@ Barriers to leveraging standardized terminology to achieve meaningful informatio
 
 The aim of the Open Concept Lab solution is to increase liquidity of data across organizational and technical boundaries by dramatically improving the usability and relevance of curated terminology resources.
 
+####What are products and services 
+
+This is too UI
 ####What does OCL allow me to do?
 
 OCL allows users- most commonly monitoring and evaluation officers at Ministries of Health or networked facilities- to 
