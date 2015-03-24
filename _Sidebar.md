@@ -3,6 +3,10 @@
 * [[History]]
 * [[2015 Roadmap]]
 * [[CIEL]]- brief, explain the partnership
+**Get Involved**  COMBINE
+* [[OCL User Community: Learn and Connect]]
+* [[OCL Developer Community: Learn and Contribute]]
+
 
 **The Nuts and Bolts**
 * [[Getting Started]]
@@ -18,9 +22,6 @@
 * [[Creating a new Collection]]
 * [[Curating and Using a Customized Dictionary]]
 
-**Get Involved**
-* [[OCL User Community: Learn and Connect]]
-* [[OCL Developer Community: Learn and Contribute]]
 
 **Educational Resources** REMOVE
 * [[Health Informatics 101]] 
