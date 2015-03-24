@@ -5,8 +5,8 @@
 
 **The Nuts and Bolts**
 * [[Getting Started]]
-* [[Creating and Managing Sources]]
 * [[Setting up an Organizational Workspace]]
+* [[Creating and Managing Sources]]
 * [[Mapping Concepts]]
 * [[Subscribing to Sources with OpenMRS]]
 
