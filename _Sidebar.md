@@ -5,7 +5,7 @@
 
 **The Nuts and Bolts**
 * [[Getting Started]]
-* [[Creating and Managing Locally Used Sources]]
+* [[Creating and Managing Sources]]
 * [[Setting up an Organizational Workspace]]
 * [[Subscribing to Sources with OpenMRS]]
 * [[Mapping Concepts]]
