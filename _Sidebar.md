@@ -9,11 +9,12 @@
 
 
 **The Nuts and Bolts**
-# [[Getting Started]]
-# [[Setting up an Organizational Workspace]]
-# [[Creating and Managing Sources]]
-# [[Mapping Concepts]]
-# [[Subscribing to Sources with OpenMRS]]
+
+1. [[Getting Started]]
+2. [[Setting up an Organizational Workspace]]
+3. [[Creating and Managing Sources]]
+4. [[Mapping Concepts]]
+5. [[Subscribing to Sources with OpenMRS]]
 
 **Reference** - REMOVE
 * [[Setting up an Account]]
