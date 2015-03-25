@@ -1,7 +1,7 @@
-Make this friendly. Dammit ;)
-Welcome to the ocl_web wiki!
+Thank you for your interest in the Open Concept Lab! 
 
-We have collected and curated this resource to serve as an introduction to the Open Concept Lab, and a starting point for developers who are interested in checking out OCL, its functionalities, its implementations, and how to get involved. Get started by reading our [[Introduction]]
+Head over to the [[About]] section to learn about OCL,its functionalities, its implementations, and how to get involved. 
 
-Explore this wiki, and feel free to email us with any and all questions/suggestions about the messaging or the product itself.  
+![](https://www.dropbox.com/s/8le0x28s3pz4l52/Screen%20Shot%202015-03-25%20at%2011.04.00%20AM.png?dl=0)
+
 
