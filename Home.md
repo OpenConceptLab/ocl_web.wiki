@@ -33,7 +33,7 @@ Our platform is designed to increase the interoperability of data by empowering 
 
 
 
-Head over to the [[About]] section to learn about OCL,its functionalities, its implementations, and how to get involved. 
+Head over to the [[About OCL]] section to learn about OCL,its functionalities, its implementations, and how to get involved. 
 
 
 
