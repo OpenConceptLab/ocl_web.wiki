@@ -1,5 +1,4 @@
 **OCL Overview**
-* [[Introduction]]
 * [[About OCL]]
 * [[2015 Roadmap]]
 * [[CIEL]]
@@ -13,7 +12,7 @@
 3. [[Creating and Managing Sources]]
 4. [[Mapping Concepts]]
 5. [[Subscribing to Sources with OpenMRS]]
-6. [[Introductory Tutorial]]
+
 
 **Reference** - REMOVE
 * [[Setting up an Account]]
