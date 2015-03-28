@@ -22,6 +22,4 @@ The resultant subset is called a **collection**. Collections may be domain speci
 [[Collections]]
 
 **Learn how to** 
-* subscribe to a source [[Subscribing to Sources]]
-* share sources [[Sharing Sources]] and 
-* manage sources [[Creating and Managing Locally Used Sources]]
+* add to a source [[Adding to Sources]]
