@@ -7,14 +7,14 @@ Our platform is designed to increase the interoperability of data by empowering 
 
 ##Features
 
-*Manage terminology in the cloud.*
+**Manage terminology in the cloud.**
 
 * Community-driven terminology management. 
 * Massive amounts of collaborative resource sharing and editing!
 * Lower costs by getting rid of unnecessary local terminology servers- OCL provides access to all major terminologies such as SNOMED, ICD 9 and 10, CPT and more.
 * Plus, hundreds of custom dictionaries and created information models ranging from Community-based Pregnancy Screening to Oncology. 
 
-*One source for terminology up to indicators.*
+**One source for terminology up to indicators.**
 
 * Indicators, clinical quality measures and terminology can be managed- all in one place. 
 
