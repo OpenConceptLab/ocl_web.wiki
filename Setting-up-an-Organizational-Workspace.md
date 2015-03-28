@@ -17,4 +17,4 @@ OCL allows organizations to search, view, export, share and compile customized s
 add info once ticket is resolved
 
 
-This completes the Organization tutorial. Next, read the [[Managing and Creating Sources]] tutorial.
+This completes the Organization tutorial. Next, read the [[Creating and Managing Sources]] tutorial.
