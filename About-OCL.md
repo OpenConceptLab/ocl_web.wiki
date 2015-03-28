@@ -10,10 +10,11 @@ Users can deploy OCL to facilitate data and data dictionary harmonization, infor
 * _Codes_ uniquely identify concepts. They are numerical codes that identify clinical terms, organized in hierarchies.
 * _Concepts_ and _Codes_ are stored in _Sources_
 * _Sources_ are created and owned by organization and groups  (ICD-10, SNOMED, country-specific health terminology sets)
-* _Relationships_ between _Concepts from different _Sources_ are shown through _Mappings_
+* _Relationships_ between _Concepts_ from different _Sources_ are shown through _Mappings_
 * _Dictionaries_ are customized groups of concepts (CIEL)
 
-####What are products and services 
+####What are products and services
+Emily needs help on this.  
 
 This is too UI- Emily likes this. Discuss keeping
 ####What does OCL allow me to do?
