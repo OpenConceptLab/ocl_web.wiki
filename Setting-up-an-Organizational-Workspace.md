@@ -1,6 +1,4 @@
-####I’m part of an organization/network of facilities/ministry of health. I want to set up a workspace so others in my organization can co-curate our local dictionary.  
-
-Great. OCL allows organizations to search, view, export, share and compile customized subsets for their use. 
+OCL allows organizations to search, view, export, share and compile customized subsets for their use. 
 
 1. To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
 
@@ -17,3 +15,6 @@ Great. OCL allows organizations to search, view, export, share and compile custo
 ####There are others at my project/facility/school/organization who would like to explore OCL and participate in selecting sources, importing proprietary sources and choosing collections to subscribe to in our workspace. How can I invite them to join me?
 
 add info once ticket is resolved
+
+
+This completes the Organization tutorial. Next, read the [[Managing and Creating Sources]] tutorial.
