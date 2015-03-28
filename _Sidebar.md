@@ -2,9 +2,8 @@
 * [[Introduction]]
 * [[History]]
 * [[2015 Roadmap]]
-* [[CIEL]]- brief, explain the partnership
-**Get Involved**  COMBINE
-* [[OCL User Community: Learn and Connect]]
+* [[CIEL]]
+* [[Community: Learn, Share and Contribute]]
 * [[OCL Developer Community: Learn and Contribute]]
 
 
