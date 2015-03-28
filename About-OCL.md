@@ -3,7 +3,24 @@ Use OCL to harmonize your health data across information systems
  
 The Open Concept Lab- OCL-   for collaborative terminology management. It gives users access to the most commonly used sources of health informatics codes.
 
-The Open Concept Lab- OCL- is is an open-source, cloud-based platform and online web application that gives users access to the most commonly used sources of health informatics codes. It allows you to map your concepts/codes to internationally standardized terminology, which makes data interoperable with more reporting systems. For a primer on health informatics, see this video/slidedeck. 
+The Open Concept Lab is is an open-source, cloud-based platform and online web application that gives users access to the most commonly used sources of health informatics codes. It allows you to map your concepts/codes to internationally standardized terminology, which makes data interoperable with more reporting systems. For a primer on health informatics, see this video/slidedeck. 
+
+
+Interoperability allows two or more clinicians, sites of care, healthcare systems, or countries to exchange, analyze and apply health information.
+
+Concepts are the building blocks of health informatics. 
+
+* _Concepts_ represent unique ideas. 
+* _Codes_ uniquely identify concepts. They are numerical codes that identify clinical terms, primitive or defined, organized in hierarchies.
+* _Terms_ refer to concepts
+* _Concepts_ and _Codes_ are stored in _Sources_
+* *Relationships between Concepts and Codes are shown through _Mappings_
+* _Sources_ are created and owned by organization and groups  (ICD-10, SNOMED, country-specific health terminology sets)
+* _Dictionaries_ are customized groups of concepts (CIEL)
+
+Typically
+** Humans communicate concepts using terms
+** Computers communicate concepts using codes
 
 - Concepts: basic building blocks of health
 - Maps is how they connect
