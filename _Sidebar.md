@@ -3,8 +3,7 @@
 * [[History]]
 * [[2015 Roadmap]]
 * [[CIEL]]
-* [[Community: Learn, Share and Contribute]]
-* [[OCL Developer Community: Learn and Contribute]]
+* [[OCL Community: Learn, Share and Contribute]]
 
 
 **The Nuts and Bolts**
