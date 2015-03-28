@@ -6,17 +6,15 @@
 
 3. Enter the information about the Source you are adding. 
 
-_Tip! Make sure to check if you are adding the source for your user profile or for your organizational profile. To toggle between these, go to XXXXXX_
+_Tip!_ Make sure to check if you are adding the source for your user profile or for your organizational profile. To toggle between these, go to XXXXXX_
  
 
-*Choose which type of source you are adding. Dictionary, Interface Terminology, Indicator Registry, or Reference. _For more on the difference between these source types, read our [[About Sources]] Section._  
+* Choose which type of source you are adding. Dictionary, Interface Terminology, Indicator Registry, or Reference. _For more on the difference between these source types, read our [[About Sources]] Section._  
+* Choose the access permissions for the source.  
+* Create an **External ID** for the source. The ID you choose should XXXXX. 
+* Choose the **Locale** you want to access the Source in. 
+* Indicate the **Supported Locales** for the Source. These are determined by XXXX
+* Provide a **Description** of the Source. 
+* **Add** your source!
 
-*Choose the access permissions for the source.  
-
-*Create an **External ID for the source. The ID you choose should XXXXX. 
-*Choose the **Locale you want to access the Source in. 
-*Indicate the **Supported Locales for the Source. These are determined by XXXX
-*Provide a description of the Source. 
-*Add your source!
-
-This completes the sources tutorial. Next, check out the [[Mapping Concepts]] tutorial.  
+This completes the **Sources tutorial. Next, check out the **[[Mapping Concepts]]** tutorial.  
