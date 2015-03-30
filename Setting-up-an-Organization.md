@@ -1,8 +1,9 @@
-OCL allows organizations to search, view, export, share and compile customized subsets for their use. 
+Organizations allow users to collaboratively manage of their terminology.  
+
 
 1. To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
 
-2. Enter your OCL Organization's workspace name (abbreviated and long form), website, and location.  
+2. Enter your OCL Organization's name (abbreviated and long form), website, and location.  
  * For example:
     - **Organization, short form:** THRIVE-Karnataka
     - **Organization, long form:** Thrive Center for Birth & Family Wellness Karnataka
