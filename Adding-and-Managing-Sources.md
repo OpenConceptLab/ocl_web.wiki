@@ -1,6 +1,7 @@
 ##Adding a Source
 
 1. To add a source 
+
 * to your individual User profile, navigate to your profile page [openconceptlab.com/users/username].
 * to your Organizational profile, navigate to....
  
