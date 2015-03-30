@@ -11,7 +11,8 @@ Users can deploy OCL to facilitate data and data dictionary harmonization, infor
 * _Concepts_ and _Codes_ are stored in _Sources_
 * _Sources_ are created and owned by organization and groups  (ICD-10, SNOMED, country-specific health terminology sets)
 * _Relationships_ between _Concepts_ from different _Sources_ are shown through _Mappings_
-* _Dictionaries_ are customized groups of concepts (CIEL)
+* Groups of mappings are stored in _Collections_
+* _Dictionaries_ are groups of concepts (CIEL)
 
 ####What are products and services
 Emily needs help on this.  
