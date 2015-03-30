@@ -8,10 +8,10 @@
 
 1. [[Getting Started]]
 2. [[Setting up an Organization]]
-3. [[Subscribing to Sources with OpenMRS]]
-4. [[Creating and Managing Sources]]
-5. [[Mapping Concepts]]
-6. [[Creating a New Collection]]
+3. [[Creating and Managing Sources]]
+4. [[Mapping Concepts]]
+5. [[Creating a New Collection]]
+6. [[Subscribing to Sources with OpenMRS]]
 7. [[Curating and Using a Customized Dictionary]]
 
 **CIEL**
