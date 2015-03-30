@@ -1,7 +1,6 @@
 **OCL Overview**
 * [[About OCL]]
 * [[2015 Roadmap]]
-* [[CIEL]]
 * [[OCL Community: Learn, Share and Contribute]]
 
 
@@ -14,3 +13,6 @@
 5. [[Mapping Concepts]]
 6. [[Creating a New Collection]]
 7. [[Curating and Using a Customized Dictionary]]
+
+**CIEL**
+* [[License]], etc
