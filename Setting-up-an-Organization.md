@@ -9,7 +9,8 @@ Organizations allow users to collaboratively manage of their terminology.
     - **Organization, long form:** Thrive Center for Birth & Family Wellness Karnataka
     - **Website:** www.who.org
     - **Company:** World Health Organization
-    - **Location:** Geneva, Switzerland 
+    - **Location:** Geneva, Switzerland
+ 
 ![](https://www.dropbox.com/s/tqeounq2o3qnw6p/Screenshot%202015-03-31%2018.26.50.jpg?dl=0)
 
 These can be changed at any time by going to your organization's user page.  Access the organization user page by going to your account profile, and then selecting the organization from the list bottom left. Click the gear button next to your organization's name, and make your edits.     
