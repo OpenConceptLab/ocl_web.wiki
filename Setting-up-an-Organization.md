@@ -1,4 +1,4 @@
-*Organizations* allow users to collaboratively manage their terminology.  
+*Organizations* own sources, and allow users to collaboratively manage terminology.  
 
 
 1. To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
