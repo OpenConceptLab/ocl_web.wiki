@@ -5,8 +5,10 @@ You can add a source to OCL through Organizational profile.
  
 2. From the Sources box, choose **Add Source** in the top right. 
 
-![](http://imgur.com/a/4Rj9q#0)
 ![add source](http://i.imgur.com/rS5gkZj.jpg)
+
+![](http://imgur.com/a/4Rj9q#0)
+
 
 3. Enter the information about the Source you are adding. 
 
