@@ -3,23 +3,23 @@ Organizations allow users to collaboratively manage of their terminology.
 
 1. To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
 
+https://www.dropbox.com/s/tqeounq2o3qnw6p/Screenshot%202015-03-31%2018.26.50.jpg?dl=0
+
 2. Enter your OCL Organization's name (abbreviated and long form), website, and location.  
  * For example:
     - **Organization, short form:** THRIVE-Karnataka
     - **Organization, long form:** Thrive Center for Birth & Family Wellness Karnataka
-    - **Website:** www.who.org
+    - **Website:** http://www.who.int/en/
     - **Company:** World Health Organization
     - **Location:** Geneva, Switzerland
  
-(<a href="http://imgur.com/6BL6J23"><img src="http://i.imgur.com/6BL6J23.png" title="source: imgur.com" /></a>)
+https://www.dropbox.com/s/rl2kfvie0fhp0b3/Screenshot%202015-03-31%2018.53.58.jpg?dl=0
 
-These can be changed at any time by going to your organization's user page.  Access the organization user page by going to your account profile, and then selecting the organization from the list bottom left. Click the gear button next to your organization's name, and make your edits.     
+_Tip!_ These can be changed at any time by going to your organization's user page.  Access the organization user page by going to your account profile, and then selecting the organization from the list bottom left. Click the gear button next to your organization's name, and make your edits.     
 
 ####How do I utilize the Organizational profile I've created?
 
-Organizations have the same permissions as individual users- and can be used in the same way. Organizations can add Sources, map concepts to each other, and subset dictionaries. Learn more about these in the following tutorials. 
-
-
+Organizations are the owners of Sources. Learn more about these in the [[Adding a Source]] tutorial. 
 
 ####There are others at my facility/organization who would like to explore OCL and participate in selecting sources, importing proprietary sources and choosing collections to subscribe to in our workspace. How can I invite them to join me?
 
