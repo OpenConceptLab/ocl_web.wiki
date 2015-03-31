@@ -16,6 +16,7 @@ Organizations allow users to collaboratively manage of their terminology.
 ![add organization](http://i.imgur.com/RloFntf.jpg)   
 
 Your organizational profile is ready!
+![](http://i.imgur.com/XrNK0HJ.jpg)
 
 
 ####How do I utilize the Organizational profile I've created?
