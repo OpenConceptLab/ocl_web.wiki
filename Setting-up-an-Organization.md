@@ -11,7 +11,7 @@ Organizations allow users to collaboratively manage of their terminology.
     - **Company:** World Health Organization
     - **Location:** Geneva, Switzerland
  
-bit.ly/19zRFfo
+![new org](bit.ly/19zRFfo)
 
 These can be changed at any time by going to your organization's user page.  Access the organization user page by going to your account profile, and then selecting the organization from the list bottom left. Click the gear button next to your organization's name, and make your edits.     
 
