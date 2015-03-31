@@ -3,7 +3,7 @@ Organizations allow users to collaboratively manage of their terminology.
 
 1. To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
 
-http://i.imgur.com/RloFntf.jpg
+![add organization](http://i.imgur.com/RloFntf.jpg)
 
 2. Enter your OCL Organization's name (abbreviated and long form), website, and location.  
  * For example:
