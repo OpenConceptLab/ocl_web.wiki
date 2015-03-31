@@ -1,4 +1,4 @@
-Organizations allow users to collaboratively manage of their terminology.  
+*Organizations* allow users to collaboratively manage their terminology.  
 
 
 1. To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
@@ -21,13 +21,12 @@ Your organizational profile is ready!
 
 ####How do I utilize the Organizational profile I've created?
 
-Organizations are the owners of Sources. Learn more about these in the [[Adding and Managing Sources]] tutorial. 
-
-_Tip!_ You can change the details at any time by going to your organization's user page.  Access the organization user page by going to your account profile, and then selecting the organization from the list bottom left. Click the gear button next to your organization's name, and make your edits.  
+Organizations are the owners of Sources. Learn more about these in the [[Adding and Managing Sources]] tutorial.  
 
 ####There are others at my facility/organization who would like to explore OCL. How can I invite them to join me on the organizational profile I've set up?
 
 Email the administration and we will help you connect others with the Organization you have set up. 
 
+_Tip!_ You can change the details at any time by going to your organization's user page.  Access the organization user page by going to your account profile, and then selecting the organization from the list bottom left. Click the gear button next to your organization's name, and make your edits. 
 
 This completes the **Organization** tutorial. Next, read the [[Adding and Managing Sources]] tutorial.
