@@ -1,6 +1,6 @@
 ##Adding a Source
 
-You can add a _Source_ to OCL through Organizational profile. 
+You can add a _Source_ to OCL through an Organizational profile. 
 
  
 From the Sources box, choose **Add Source** in the top right. 
