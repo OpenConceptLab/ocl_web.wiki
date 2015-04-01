@@ -63,29 +63,30 @@ j. Sui Generis Database Rights means rights other than copyright resulting from 
 
 a. License Grant.
 
-1.	The Columbia International eHealth Laboratory dictionary (CIEL) is a shared open concept dictionary.  CIEL is protected by copyright.
 
-2.	Portions of CIEL content were created by and/or are owned by other entities.  This content includes, but is not limited to, Intelligent Medical Objects, Inc. (IMO) lexical codes.  IMO is the sole owner of the copyrights in the IMO lexical codes, which are protected by copyright separate and apart from any Copyright and Similar Rights (i) existing in CIEL content or (ii) deriving from the compilation of CIEL and IMO proprietary materials.
+1. The Columbia International eHealth Laboratory dictionary (CIEL) is a shared open concept dictionary.  CIEL is protected by copyright.
 
-3.	Content made available through CIEL may be used, reproduced, and Shared:
+2. Portions of CIEL content were created by and/or are owned by other entities.  This content includes, but is not limited to, Intelligent Medical Objects, Inc. (IMO) lexical codes.  IMO is the sole owner of the copyrights in the IMO lexical codes, which are protected by copyright separate and apart from any Copyright and Similar Rights (i) existing in CIEL content or (ii) deriving from the compilation of CIEL and IMO proprietary materials.
 
-A.	By any entity making Non-Commercial use of the Licensed Material;
+3. Content made available through CIEL may be used, reproduced, and Shared:
 
-B.	Worldwide;
+A. By any entity making Non-Commercial use of the Licensed Material;
 
-C.	Including or not including Derivative Works;
+B. Worldwide;
 
-D.	Provided that Licensee provides proper attribution, as explicitly detailed in Section 3 of this License.
+C. Including or not including Derivative Works;
 
-4.	Media and formats; technical modifications allowed. The Licensor authorizes Licensee to make technical modifications necessary to exercise the Licensed Rights in all media and formats whether now known or hereafter created. The Licensor waives and/or agrees not to assert any right or authority to forbid Licensee from making technical modifications necessary to exercise the Licensed Rights. For purposes of this License, simply making modifications authorized by this Section 2(a)(4) never produces Derivative Works.
+D. Provided that Licensee provides proper attribution, as explicitly detailed in Section 3 of this License.
 
-5.	Downstream recipients.
+4. Media and formats; technical modifications allowed. The Licensor authorizes Licensee to make technical modifications necessary to exercise the Licensed Rights in all media and formats whether now known or hereafter created. The Licensor waives and/or agrees not to assert any right or authority to forbid Licensee from making technical modifications necessary to exercise the Licensed Rights. For purposes of this License, simply making modifications authorized by this Section 2(a)(4) never produces Derivative Works.
 
-A.	Offer from the Licensor – Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this License.
+5. Downstream recipients.
 
-B.	No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material
+A. Offer from the Licensor – Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this License.
 
-b.	Other rights.
+B.No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material
+
+b. Other rights.
 
 1.	Patent and trademark rights are not licensed under this License.
 
