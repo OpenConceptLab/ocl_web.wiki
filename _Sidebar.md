@@ -14,4 +14,4 @@
 5. [[Subscribing to Sources with OpenMRS]]
 
 **CIEL**
-* [[License]], etc
+* [[CIEL Legal Terms and License]]
