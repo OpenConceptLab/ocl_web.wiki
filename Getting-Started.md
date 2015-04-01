@@ -10,4 +10,4 @@ Great! First, let’s set up an account.
 4. An e-mail will be sent to your email Inbox.
 5. Follow the link in the email to confirm your e-mail address and activate your account. 
 
-Next, learn how to set up an Organizational Workspace. [[Setting Up an Organizational Workspace]]
+Next, learn how to set up an Organizational Workspace. [[Setting Up an Organization]]
