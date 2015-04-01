@@ -1,15 +1,14 @@
-#Creating Concepts
-Users can create new Concepts in OCL. 
+**Users can create new Concepts in OCL.** 
 
-######In your user profile, select the Source you want to add a concept to. 
+* In your user profile, select the Source you want to add a concept to. 
 
 ![choose source](http://i.imgur.com/bXGRJ8q.jpg)
 
-######Select "Add Concept". 
+* Select "Add Concept". 
 
 ![addconcept](http://i.imgur.com/Qhghaui.jpg)
 
-######Add the details of the Concept you are adding. 
+* Add the details of the Concept you are adding. 
 
 ![addingconcept](http://i.imgur.com/x0VpSeS.jpg)
 
