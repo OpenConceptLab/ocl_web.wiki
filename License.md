@@ -1,35 +1,27 @@
 ##TERMS OF USE
 
 
-
 The Columbia International eHealth Laboratory (CIEL) dictionary is a shared open concept dictionary.  CIEL is protected by copyright.
 
 Portions of CIEL content were created by and/or are owned by other entities.  This content includes, but is not limited to, Intelligent Medical Objects, Inc. (IMO) lexical codes.  IMO is the sole owner of the copyrights in the IMO lexical codes, which are protected by copyright and similar rights separate and apart from any rights (i) existing in CIEL content or (ii) deriving from the compilation of CIEL and other proprietary materials, including but not limited to the IMO lexical codes.
 
 
-
 The rights granted under this license are limited to the right to use and reproduce the CIEL licensed material and the proprietary material incorporated therein, including but not limited to the IMO lexical codes.  Nothing in this license shall be interpreted to constitute an ownership interest in CIEL or the proprietary material included therein.
-
 
 
 Content made available through CIEL may be used, reproduced, and shared: by any entity making Non-Commercial use of the CIEL licensed material; worldwide; including or not including derivative works; provided that the CIEL licensee or end user provides proper attribution to the source material, whether it be derived from CIEL or another entity.
 
 
-
 When any licensee or end user uses, reproduces, or shares the CIEL licensed material, including in modified or derivative form, the licensee or end user must retain the following information: identification of the creator(s) of the CIEL licensed material and any others designated to receive attribution; a copyright notice; and, a notice that refers to this license.  Attribution is required for any and all content creators of the CIEL licensed material, including but not limited to CIEL and IMO.  The right to use, reproduce and share the CIEL licensed material is contingent upon the licensee or end user’s compliance with this attribution requirement.
-
 
 
 No modification or derivative works based on the CIEL licensed material and the proprietary material included therein will be deemed to destroy or supersede any copyright or similar rights that do or will exist in the CIEL licensed material and the proprietary material included therein.
 
 
-
 No modification or derivative works based on the CIEL licensed material and the proprietary material included therein will be deemed to nullify or destroy the right to attribution to each and every content creator and owner of the CIEL licensed material and the proprietary material included therein.
 
 
-
 When any licensee or end user reproduces or shares the CIEL licensed material, that licensee or end user must do so UNDER EXACTLY THE SAME TERMS AS THIS LICENSE.
-
 
 
 All copyrights and similar rights and all rights to attribution will survive the termination of this license.
@@ -39,38 +31,37 @@ All copyrights and similar rights and all rights to attribution will survive the
 ##MODIFIED CREATIVE COMMONS ATTRIBUTION-NONCOMMERCIAL LICENSE
 
 
-
 By exercising the Licensed Rights (defined below), Licensee accepts and agrees to be bound by the terms and conditions of this CIEL License (“License”).  To the extent this License may be interpreted as a contract, Licensee is granted the Licensed Rights in consideration of Licensee’s acceptance of these terms and conditions, and the Licensor grants Licensee such rights in consideration of benefit the Licensor receives from making the Licensed Material available under these terms and conditions.
 
 
 
 ###Section 1 – Definitions.
 
-a.	Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized.
+a. Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized.
 
-b.	Derivative Works means material subject to Copyright and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor.
+b. Derivative Works means material subject to Copyright and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor.
 
-c.	Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements.
+c. Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements.
 
-d.	Licensed Material means the Columbia International eHealth Laboratory (CIEL) concept dictionary and portions of CIEL created and/or owned by other entities including but not limited to Intelligent Medical Objects, Inc. (IMO) and IMO lexical codes.
+d. Licensed Material means the Columbia International eHealth Laboratory (CIEL) concept dictionary and portions of CIEL created and/or owned by other entities including but not limited to Intelligent Medical Objects, Inc. (IMO) and IMO lexical codes.
 
-e.	Licensed Rights means the rights granted to Licensee subject to the terms and conditions of this License, which are limited to all Copyright and Similar Rights that apply to Licensee’s use of the Licensed Material and that the Licensor has authority to license.
+e. Licensed Rights means the rights granted to Licensee subject to the terms and conditions of this License, which are limited to all Copyright and Similar Rights that apply to Licensee’s use of the Licensed Material and that the Licensor has authority to license.
 
-f.	Licensee means the individual or entity exercising the Licensed Rights under this License.
+f. Licensee means the individual or entity exercising the Licensed Rights under this License.
 
-g.	Licensor means the individual(s) or entity(ies) granting rights under this License, namely the Columbia International eHealth Laboratory (CIEL) dictionary and Intelligent Medical Objects, Inc. (IMO®) (“IMO”).
+g. Licensor means the individual(s) or entity(ies) granting rights under this License, namely the Columbia International eHealth Laboratory (CIEL) dictionary and Intelligent Medical Objects, Inc. (IMO®) (“IMO”).
 
-h.	Non-Commercial means not primarily intended for or directed towards commercial advantage or monetary compensation.
+h. Non-Commercial means not primarily intended for or directed towards commercial advantage or monetary compensation.
 
-i.	Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them.
+i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them.
 
-j.	Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world.
+j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world.
 
 
 
 ###Section 2 – Scope.
 
-a.	License Grant.
+a. License Grant.
 
 1.	The Columbia International eHealth Laboratory dictionary (CIEL) is a shared open concept dictionary.  CIEL is protected by copyright.
 
