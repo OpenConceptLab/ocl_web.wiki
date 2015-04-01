@@ -1,6 +1,6 @@
 **Users can create new Concepts in OCL.** 
 
-* In your user profile, select the Source you want to add a concept to. 
+* In your user profile, select the _Source_ you want to add a _Concept_ to. 
 
 ![choose source](http://i.imgur.com/bXGRJ8q.jpg)
 
@@ -8,12 +8,12 @@
 
 ![addconcept](http://i.imgur.com/Qhghaui.jpg)
 
-* Add the details of the Concept you are adding. 
+* Add the details of the _Concept_ you are adding. 
 
 ![addingconcept](http://i.imgur.com/x0VpSeS.jpg)
 
 #Managing Concepts
-Once you've added your concept, you can view **Concept Details**, any **Mappings**, and the edit **History**.
+Once you've added your _Concept_, you can view **Concept Details**, any **Mappings**, and the edit **History**.
 
 * **Concept Details** is where you can add synonyms to the _Concept_, add a _Description_, and add any _Extra_ information.
 
