@@ -1,11 +1,11 @@
 **Organizations** own _Sources_, and allow users to collaboratively manage terminology.  
 
 
-1. To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
+* To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
 
 ![add org](http://i.imgur.com/sIOma6g.jpg)
 
-2. Enter your OCL Organization's name (abbreviated and long form), website, and location.  
+* Enter your OCL Organization's name (abbreviated and long form), website, and location.  
  * For example:
     - **Organization, short form:** THRIVE-Karnataka
     - **Organization, long form:** Thrive Center for Birth & Family Wellness Karnataka
