@@ -1,4 +1,4 @@
-*Mapping concepts is the way to show how different _Concepts_ relate to each other. There are two discrete types of mapping that OCL supports.*
+**Mapping concepts is the way to show how different _Concepts_ relate to each other. There are two discrete types of mapping that OCL supports.**
 
 ###Internal
 OCL allows users to map _Concepts_ from _Sources_ stored on OCL to other _Concepts_ from _Sources_ stored in OCL 
