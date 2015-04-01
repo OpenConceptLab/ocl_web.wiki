@@ -1,4 +1,4 @@
-[##TERMS OF USE](https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=4babfcfd7e&view=att&th=14c6b5edb1c254b0&attid=0.1&disp=inline&realattid=f_i7w1vcto1&safe=1&zw&sadat=ANGjdJ8uuCbNUG57nZAxiRrhSfmpSMq23aQNXE93M3hu5zWOSuDyWhaQeeeKHT0&sadnir=1&saduie=AG9B_P8FvnQXjInSgjQUj6UJw0Mn&sadet=1427852576387&sadat=ANGjdJ-39O4sKV_CbFjsibWYanNasGc7TXl6J5qYlvx-xtr969A8PGxKoqbKTiM&sads=am8H1BpwZ0jqGo_fBs2Tvsiu-M0)
+##[TERMS OF USE](https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=4babfcfd7e&view=att&th=14c6b5edb1c254b0&attid=0.1&disp=inline&realattid=f_i7w1vcto1&safe=1&zw&sadat=ANGjdJ8uuCbNUG57nZAxiRrhSfmpSMq23aQNXE93M3hu5zWOSuDyWhaQeeeKHT0&sadnir=1&saduie=AG9B_P8FvnQXjInSgjQUj6UJw0Mn&sadet=1427852576387&sadat=ANGjdJ-39O4sKV_CbFjsibWYanNasGc7TXl6J5qYlvx-xtr969A8PGxKoqbKTiM&sads=am8H1BpwZ0jqGo_fBs2Tvsiu-M0)
 
 
 The Columbia International eHealth Laboratory (CIEL) dictionary is a shared open concept dictionary.  CIEL is protected by copyright.
