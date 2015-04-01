@@ -4,7 +4,7 @@ Building capacity in health informatics, healthcare quality improvement and ulti
 
 **Developers**
 
-OCL features an open API: this allows and encourages developers from all over the world to access its features and functionality, and tailor them to the needs of their user base.  OCL is designed to fill a gap in low-to-middle income countries (LMIC), where standardized terminology in health informatics is lacking. (For more on health informatics, check out the [OCL: Health Informatics](https://github.com/OpenConceptLab/ocl_web/wiki/OCL:-Health-Informatics) page. 
+OCL features an open API: this allows and encourages developers from all over the world to access its features and functionality, and tailor them to the needs of their user base.  OCL is designed to fill a gap in low-to-middle income countries (LMIC), where standardized terminology in health informatics is lacking. 
 
 **Join** to our [OCL-Dev Google Group](ocl-dev@googlegroups.com) to connect with other developers working on this project.
  
