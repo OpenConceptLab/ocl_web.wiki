@@ -1,4 +1,4 @@
-**Mapping concepts is the way to show how different _Concepts_ relate to each other. There are two discrete types of mapping that OCL supports.
+*Mapping concepts is the way to show how different _Concepts_ relate to each other. There are two discrete types of mapping that OCL supports.*
 
 ###Internal
 OCL allows users to map _Concepts_ from _Sources_ stored on OCL to other _Concepts_ from _Sources_ stored in OCL 
@@ -26,6 +26,7 @@ OCL also allows users to map _Concepts_ from _Sources_ stored in OCL to _Concept
 ![mappingurl](http://i.imgur.com/U9oup9p.jpg)
 
 #EXTERNAL MAPPINGS
+To _Map_ one _Concept_ (the reference concept) to another _Concept_ (the destination concept) from a _Source_ stored outside of OCL (e.g. to map a _Concept_ from CIEL to a _Concept_ in RxNorm)
 
 * Navigate to the _Source_ where the reference concept is stored. 
 ![sourcemap](http://i.imgur.com/w2ypA78.jpg)  
