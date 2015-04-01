@@ -1,4 +1,4 @@
-* ##TERMS OF USE
+##TERMS OF USE
 
 
 The Columbia International eHealth Laboratory (CIEL) dictionary is a shared open concept dictionary.  CIEL is protected by copyright.
@@ -37,7 +37,7 @@ By exercising the Licensed Rights (defined below), Licensee accepts and agrees t
 
 ###Section 1 – Definitions.
 
-a.Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized.
+a. Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized.
 
 b. Derivative Works means material subject to Copyright and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor.
 
