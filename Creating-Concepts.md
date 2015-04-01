@@ -1,4 +1,4 @@
-**Users can create new Concepts in OCL.** 
+**Users can create new _Concepts_ in OCL.** 
 
 * In your user profile, select the _Source_ you want to add a _Concept_ to. 
 
