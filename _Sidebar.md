@@ -2,7 +2,7 @@
 * [[About OCL]]
 * [[Features]]
 * [[2015 Roadmap]]
-* [[OCL Community: Learn, Share and Contribute]]
+* [[OCL Community]]
 
 
 **The Nuts and Bolts**
