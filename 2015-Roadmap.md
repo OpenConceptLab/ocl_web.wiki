@@ -1,20 +1,28 @@
-## In the next 12 months, we have big plans for OCL. 
+### April 2015
+* OCL Launch!
+* Basic functionality complete: 
+    * Powerful search
+    * Create users and organizations
+    * Build your own sources and create/edit concepts and mappings
+* CIEL dictionary imported
+* All functionality implemented through APIs
+* OpenMRS subscription to a single source (e.g. CIEL dictionary)
 
-### 2015 OCL Roadmap  
+### 2015 Q2
+* Friendlier user interface
+* Optimized search (e.g. better weighting of search terms to improve likelihood of finding the correct result)
+* Full support for creating and managing collections (i.e. references to concepts from other sources)
+* Import WHO ICD-10 source
+* CIEL transition to managing dictionary on OCL instead of in OpenMRS
+* Secured access to OCL website and API (e.g. https encryption)
+* Export, subscription performance improvements
+* Server/hardware stability and performance improvements
 
-###Q1 2015
-  * Functionality for creating customized subsets on OCL is live. 
-  * Users can subscribe to one source.
-    * OCL is currently (Q1 2015) launching its subscription module, allowing the Kenya Ministry of Health to subscribe to the complete [CIEL dictionary](http://ciel.dbmi.columbia.edu/ciel/?q=conceptdictionary). 
-
-###Q2 2015
-
-In mid-2015, OCL will allow users to subscribe to multiple [[Sources]] (Apelon use case)
-
-###Q3 2015
-  * Ability to curate collections, share subsets and core data sets is live.	
-
-###Q4 2015
-  * Community collaboration is live and robust.
-    * vet collections via certifications and ratings
-    * social functionality
+### Future features
+* RSS feeds of changes to sources, collections, and concepts
+* Social functionality
+    * Improved organization management - better control of access to content for members of an organization
+    * Ability for users to "star" sources, collections, and concepts
+* Collection/source comparisons
+* Ability for users to "follow" organizations or other users
+* FHIR API compatibility
