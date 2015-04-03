@@ -1,17 +1,17 @@
-**Organizations** own _Sources_, and allow users to collaboratively manage terminology.  
+**Organizations** make it easy for users to collaboratively manage content. 
 
+Users can create sources that are owned by any organization they are a member of, so that other members of the same organization can also edit that content. Organization in OCL have their own URL (e.g. http://www.openconceptlab.com/orgs/MyOrganization/).
 
-* To create an organization-specific domain in OCL, choose "New Organization" from the + button's pull down list on the top of the OCL page.
+* To create an organization in OCL, choose "New Organization" from the "+" menu on the top-right:
 
 ![add org](http://i.imgur.com/sIOma6g.jpg)
 
-* Enter your OCL Organization's name (abbreviated and long form), website, and location.  
- * For example:
-    - **Organization, short form:** THRIVE-Karnataka
-    - **Organization, long form:** Thrive Center for Birth & Family Wellness Karnataka
-    - **Website:** http://www.who.int/en/
-    - **Company:** World Health Organization
-    - **Location:** Geneva, Switzerland
+* Enter your new Organization's information. Note that the **short** name you give your organization is used as your organization's URL, so choose something short and recognizable. For example: 
+    - **Organization, short form:** CIEL
+    - **Organization, long form:** Columbia International eHealth Laboratory
+    - **Website:** http://ciel.dbmi.columbia.edu/
+    - **Company:** Columbia University
+    - **Location:** New York City, NY, USA
 
 ![add organization](http://i.imgur.com/RloFntf.jpg)   
 
