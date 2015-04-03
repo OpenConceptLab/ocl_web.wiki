@@ -1,8 +1,18 @@
-Use OCL to harmonize your health data across information systems- **JON WHAT DID YOU SAY WEDNESDAY THAT WAS SO GOOD?!** 
- 
-The Open Concept Lab- OCL- is a powerful open-source, cloud based platform for collaborative terminology management. The aim of the Open Concept Lab solution is to increase liquidity of data across organizational and technical boundaries by dramatically improving the usability and relevance of curated terminology resources.  It gives users access to the most commonly used sources of health informatics codes. The platform allows users to map local concepts/codes to internationally standardized terminology, which makes data interoperable with more reporting systems. 
+## This page will be rewritten
 
-Users can deploy OCL to facilitate data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. By managing and sharing this information, communities of practice can to accelerate convergence on best practices for data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. This toolset includes innovative features that provide essential benefits to users at the facility and government level.
+
+
+#### OCL is an open-source, cloud-based platform for collaborative terminology management. 
+
+
+#### Use OCL to harmonize your health data across platforms and to enable interoperability, so that you can better use your health information to improve health.
+
+
+The aim of OCL is to increase liquidity of data across organizational boundaries by improving the usability of your data. Curated terminology resources. It gives users access to the most commonly used sources of health informatics codes. The platform allows users to map local concepts/codes to internationally standardized terminology, which makes data interoperable with more reporting systems.
+
+Users can use OCL to facilitate dictionary harmonization, information exchange, and reuse of analytics tools and approaches. 
+
+By managing and sharing this information, communities of practice can to accelerate convergence on best practices for data and data dictionary harmonization, information exchange, and reuse of analytics tools and approaches. This toolset includes innovative features that provide essential benefits to users at the facility and government level.
 
 **Concepts are the building blocks of health informatics.** 
 
