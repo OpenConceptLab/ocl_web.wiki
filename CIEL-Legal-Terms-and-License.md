@@ -1,4 +1,4 @@
-##[Full text PDF](https://www.dropbox.com/s/ij7ttqupiwpkfic/CIEL%20Terms%20of%20Use.pdf?dl=0)
+[Full text PDF](https://www.dropbox.com/s/ij7ttqupiwpkfic/CIEL%20Terms%20of%20Use.pdf?dl=0)
 
 The Columbia International eHealth Laboratory (CIEL) dictionary is a shared open concept dictionary.  CIEL is protected by copyright.
 
