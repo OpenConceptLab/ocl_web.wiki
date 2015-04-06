@@ -135,3 +135,5 @@ d.	Any arrangements, understandings, or agreements regarding the Licensed Materi
 e.	Sections 1 and 5 survive termination of this License.
 
 f.	To the extent possible, if any provision of this License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this License without affecting the enforceability of the remaining terms and conditions.
+
+[Full text PDF of Terms of Use](https://www.dropbox.com/s/ij7ttqupiwpkfic/CIEL%20Terms%20of%20Use.pdf?dl=0)
