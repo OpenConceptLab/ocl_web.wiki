@@ -1,5 +1,3 @@
-[Full text PDF](https://www.dropbox.com/s/ij7ttqupiwpkfic/CIEL%20Terms%20of%20Use.pdf?dl=0)
-
 The Columbia International eHealth Laboratory (CIEL) dictionary is a shared open concept dictionary.  CIEL is protected by copyright.
 
 Portions of CIEL content were created by and/or are owned by other entities.  This content includes, but is not limited to, Intelligent Medical Objects, Inc. (IMO) lexical codes.  IMO is the sole owner of the copyrights in the IMO lexical codes, which are protected by copyright and similar rights separate and apart from any rights (i) existing in CIEL content or (ii) deriving from the compilation of CIEL and other proprietary materials, including but not limited to the IMO lexical codes.
