@@ -5,34 +5,24 @@ The Columbia International eHealth Laboratory (CIEL) dictionary is a shared open
 
 Portions of CIEL content were created by and/or are owned by other entities.  This content includes, but is not limited to, Intelligent Medical Objects, Inc. (IMO) lexical codes.  IMO is the sole owner of the copyrights in the IMO lexical codes, which are protected by copyright and similar rights separate and apart from any rights (i) existing in CIEL content or (ii) deriving from the compilation of CIEL and other proprietary materials, including but not limited to the IMO lexical codes.
 
-
 The rights granted under this license are limited to the right to use and reproduce the CIEL licensed material and the proprietary material incorporated therein, including but not limited to the IMO lexical codes.  Nothing in this license shall be interpreted to constitute an ownership interest in CIEL or the proprietary material included therein.
-
 
 Content made available through CIEL may be used, reproduced, and shared: by any entity making Non-Commercial use of the CIEL licensed material; worldwide; including or not including derivative works; provided that the CIEL licensee or end user provides proper attribution to the source material, whether it be derived from CIEL or another entity.
 
-
 When any licensee or end user uses, reproduces, or shares the CIEL licensed material, including in modified or derivative form, the licensee or end user must retain the following information: identification of the creator(s) of the CIEL licensed material and any others designated to receive attribution; a copyright notice; and, a notice that refers to this license.  Attribution is required for any and all content creators of the CIEL licensed material, including but not limited to CIEL and IMO.  The right to use, reproduce and share the CIEL licensed material is contingent upon the licensee or end user’s compliance with this attribution requirement.
-
 
 No modification or derivative works based on the CIEL licensed material and the proprietary material included therein will be deemed to destroy or supersede any copyright or similar rights that do or will exist in the CIEL licensed material and the proprietary material included therein.
 
-
 No modification or derivative works based on the CIEL licensed material and the proprietary material included therein will be deemed to nullify or destroy the right to attribution to each and every content creator and owner of the CIEL licensed material and the proprietary material included therein.
 
-
 When any licensee or end user reproduces or shares the CIEL licensed material, that licensee or end user must do so UNDER EXACTLY THE SAME TERMS AS THIS LICENSE.
-
 
 All copyrights and similar rights and all rights to attribution will survive the termination of this license.
 
 
-
 ##MODIFIED CREATIVE COMMONS ATTRIBUTION-NONCOMMERCIAL LICENSE
 
-
 By exercising the Licensed Rights (defined below), Licensee accepts and agrees to be bound by the terms and conditions of this CIEL License (“License”).  To the extent this License may be interpreted as a contract, Licensee is granted the Licensed Rights in consideration of Licensee’s acceptance of these terms and conditions, and the Licensor grants Licensee such rights in consideration of benefit the Licensor receives from making the Licensed Material available under these terms and conditions.
-
 
 
 ###Section 1 – Definitions.
@@ -62,7 +52,6 @@ j. Sui Generis Database Rights means rights other than copyright resulting from 
 ###Section 2 – Scope.
 
 a. License Grant.
-
 
 1. The Columbia International eHealth Laboratory dictionary (CIEL) is a shared open concept dictionary.  CIEL is protected by copyright.
 
