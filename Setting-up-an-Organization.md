@@ -17,7 +17,7 @@ Members of an organization can edit any content owned by the organization. Organ
 
 * The permanent URL for this organization in OCL is: http://www.openconceptlab.com/orgs/CIEL/
 
-![New Organization](http://i.imgur.com/K1hgBYy.jpg)   
+![New Organization](http://i.imgur.com/eY7TzQ9.jpg)   
 
 
 #### Working with your new organization
@@ -27,7 +27,13 @@ Use organizations to collaborate with other users. Any member of an organization
 
 #### Joining an organization
 
-An existing member of an organization can add other users by going to the "Details" section of the organization profile page and selecting "Add Member". To join an existing organization, contact one of the organization administrators to add you.
+An existing member of an organization can add other users by going to the "Details" section of the organization profile page and selecting "Add Member". To join an existing organization, navigate to your user profile. Then, select the Organization, and navigate to the Details tab. 
+
+![addamember](http://i.imgur.com/r4SUeXA.jpg)
+
+Then, add the member. 
+
+![addamember](http://i.imgur.com/HREyXJB.jpg) 
 
 
 
