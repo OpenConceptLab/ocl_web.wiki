@@ -27,14 +27,13 @@ Use organizations to collaborate with other users. Any member of an organization
 
 #### Joining an organization
 
-An existing member of an organization can add other users by going to the "Details" section of the organization profile page and selecting "Add Member". To join an existing organization, navigate to your user profile. Then, select the Organization, and navigate to the Details tab. 
+An existing member of an Organization can add other users by going to the "Details" section of the organization profile page and selecting "Add Member".
 
 ![addamember](http://i.imgur.com/r4SUeXA.jpg)
 
 Then, add the member. 
 
 ![addamember](http://i.imgur.com/HREyXJB.jpg) 
-
 
 
 This completes the **Organization** tutorial. Next, read the [[Adding and Managing Sources]] tutorial.
