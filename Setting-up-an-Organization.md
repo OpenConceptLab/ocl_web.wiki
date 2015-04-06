@@ -17,7 +17,7 @@ Members of an organization can edit any content owned by the organization. Organ
 
 * The permanent URL for this organization in OCL is: http://www.openconceptlab.com/orgs/CIEL/
 
-![New Organization](http://i.imgur.com/RloFntf.jpg)   
+![New Organization](http://i.imgur.com/K1hgBYy.jpg)   
 
 
 #### Working with your new organization
