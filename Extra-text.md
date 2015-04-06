@@ -20,3 +20,7 @@ Building capacity in health informatics, healthcare quality improvement and ulti
 Elements of our model (online terminology search, collaborative terminology mapping, centralized curation) have been used by users in 50+ countries in the last year alone. We already have commitments from community, facility, district and national-level platform developers (e.g. CommCare, MedicMobile, OpenMRS, DHIS2), implementing organizations and governments (Government of Rwanda, Partners In Health), a global information exchange initiative (OpenHIE), multi-laterals (WHO eHealth and Knowledge Management), and donors (USAID) to use this platform to support semantic interoperability goals.
 
 OCL thrives on its community of users. We'll post invitations to meet ups, alert you of upcoming community forums for engagement and feedback, and initiate discussions around using and improving OCL.
+
+
+**Your organization is ready!**
+![](http://i.imgur.com/XrNK0HJ.jpg)
