@@ -1,6 +1,6 @@
-**Organizations** make it easy for users to collaboratively manage content. 
+**Organizations** make it easy for users to collaboratively manage content, such as sources and concepts. 
 
-Members of an organization can edit any content owned by the organization, such as sources. Organizations in OCL have their own URL (e.g. http://www.openconceptlab.com/orgs/MyOrganization/).
+Members of an organization can edit any content owned by the organization. Organizations in OCL have their own URL (e.g. http://www.openconceptlab.com/orgs/MyOrganization/).
 
 #### Create an Organization
 
