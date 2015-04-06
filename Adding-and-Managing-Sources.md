@@ -4,7 +4,7 @@
 From the Sources box, choose **Add Source** in the top right. 
 
 
-![add source](http://i.imgur.com/1PUhUxD.jpg)
+![add source](http://i.imgur.com/LNjKYTB.jpg)
 
 
 Enter the information about the _Source_ you are adding. 
