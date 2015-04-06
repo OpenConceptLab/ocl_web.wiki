@@ -1,1 +1,0 @@
-[Full text PDF of Terms of Use](https://www.dropbox.com/s/ij7ttqupiwpkfic/CIEL%20Terms%20of%20Use.pdf?dl=0)
