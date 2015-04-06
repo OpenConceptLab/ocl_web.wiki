@@ -24,10 +24,6 @@ By managing and sharing this information, communities of practice can to acceler
 * Groups of mappings are stored in _Collections_
 * _Dictionaries_ are groups of concepts (CIEL)
 
-####What are products and services
-Emily needs help on this.  
-
-This is too UI- Emily likes this. Discuss keeping
 ####What does OCL allow me to do?
 
 OCL allows users to 
