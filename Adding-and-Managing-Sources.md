@@ -9,7 +9,7 @@ From the Sources box, choose **Add Source** in the top right.
 
 Enter the information about the _Source_ you are adding. 
 
-![add source info](http://i.imgur.com/7rG5ftg.jpg)
+![add source info](http://i.imgur.com/65jhiKM.jpg)
 
 * Choose which **Type** of _Source_ you are adding. 
 
@@ -29,6 +29,6 @@ Enter the information about the _Source_ you are adding.
 * **Add** your _source_!
 
 Now you can view your _source_ on your Organization profile. 
-![Imgur](http://i.imgur.com/lydx10h.jpg)
+![Imgur](http://i.imgur.com/dsS7hHi.jpg)
 
 This completes the **Sources** tutorial. Next, check out the **[[Mapping Concepts]]** tutorial.  
