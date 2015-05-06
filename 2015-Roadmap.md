@@ -1,14 +1,15 @@
-### April 2015
+### 2015 Q2
 * OCL Launch!
 * Basic functionality complete: 
-    * Powerful search
+    * Full-text search
     * Create users and organizations
     * Build your own sources and create/edit concepts and mappings
+    * Export of sources using AWS
 * CIEL dictionary imported
 * All functionality implemented through APIs
 * OpenMRS subscription to a single source (e.g. CIEL dictionary)
 
-### 2015 Q2
+### 2015 Q3
 * Friendlier user interface
 * Optimized search (e.g. better weighting of search terms to improve likelihood of finding the correct result)
 * Full support for creating and managing collections (i.e. references to concepts from other sources)
