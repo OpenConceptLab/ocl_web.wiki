@@ -11,5 +11,6 @@ The easiest way to learn how to use OCL is to follow the work through the docume
 2. [[Setting up an Organization]]
 3. [[Adding and Managing Sources]]
 4. [[Creating Concepts]]
-4. [[Mapping Concepts]]
-5. [[Subscribing to Sources with OpenMRS]]
+5. [[Mapping Concepts]]
+6. [[Creating and Managing Collections]]
+7. [[Subscribing to Sources with OpenMRS]]
