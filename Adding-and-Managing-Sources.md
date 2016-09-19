@@ -1,8 +1,12 @@
-**You can add a _Source_ to OCL through an Organizational profile.** 
+## Overview
+Sources are versioned repositories that are used to create and edit concepts and mappings. Examples of sources include an OpenMRS concept dictionary (e.g. CIEL, AMPATH, PIH), a reference terminology or code set (e.g. SNOMED CT, ICD-10), or an indicator registry (e.g. WHO Indicator Registry). Users may also create custom repositories, which can represent local or proprietary content or content that is still under development. Each source is owned by either a user or an organization.
 
- 
+Note: Collections are used to create subsets of concepts and mappings that are defined in other sources. Refer to [[Creating and Managing Collections]] for more information.
+
+## Creating a Source
+**You can add a _Source_ to OCL through your user profile or through an _Organization_ profile.** 
+
 From the Sources box, choose **Add Source** in the top right. 
-
 
 ![add source](http://i.imgur.com/LNjKYTB.jpg)
 
