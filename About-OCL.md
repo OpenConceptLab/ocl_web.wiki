@@ -1,7 +1,3 @@
-## This page will be rewritten
-
-
-
 #### OCL is an open-source, cloud-based platform for collaborative terminology management. 
 
 
@@ -34,22 +30,7 @@ OCL allows users to
 * _share_ customized subsets, collections or dictionaries with other organizations
 * _review_ and adopt xxxxx talk about QMs here
 * _compare_ xxxx
-* _see_ how concepts map to each other across dictionaries, allowing more dynamic measurement and ensuring interoperability 
- 
-
-
-
-**History**
-
-Jon Payne of OCL and Andy Kanter of CIEL have been working together since 2010 on making the CIEL dictionary as accessible as possible for eHealth or mHealth applications in LMIC. 
-
-This release of OCL makes it possible to subscribe to the CIEL dictionary through a users existing **[OpenMRS]((http://ps.columbia.edu/))** instance. With OCL’s subsetting and collaborative functionalities, this represents a major step forward in making the CIEL dictionary more customizable for users.  
-
-
-**[Columbia International eHealth Laboratory (CIEL)]( http://www.mvgnet.org/ciel/?q=content/columbia-international-ehealth-laboratory-ciel)**
-
-The Columbia International eHealth Laboratory (CIEL) grew out of a grant from the Rockefeller Foundation to create an eHealth program at Columbia University. Originally a collaboration between the **[Mailman School of Public Health's Department of Epidemiology](http://www.mailman.columbia.edu/academic-departments/epidemiology)**, the **[College of Physician and Surgeons' Department of Biomedical Informatics](http://ps.columbia.edu/)** and the **[Earth Institute](http://www.earthinstitute.columbia.edu/sections/view/9)**, this eHealth program fostered joint work around eHealth and mHealth projects in several low and middle income countries. Part of this joint work included development of a common health data dictionary (the CIEL/MVP dictionary) and a common eHealth platform (Millennium Villages Global Network) which are now maintained by CIEL. CIEL supports innovative eHealth and mHealth work by students, faculty and the global community, using standards-based and open source software and technologies.
-
+* _see_ how concepts map to each other across dictionaries, allowing more dynamic measurement and ensuring interoperability
 
 
 
